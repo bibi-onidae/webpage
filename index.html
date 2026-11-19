@@ -563,37 +563,22 @@ const SITE_DATA = {
       ]
     },
 
-    /* 심사 중인 논문이 생기면 이 그룹의 주석을 풀고 사용하세요
     {
-      label: 'UNDER REVIEW', color: '#7A6FBF',
+      label: 'IN PRODUCTION', color: '#7A6FBF',
       items: [
         {
-          title: '논문 제목',
-          authors: 'Hwang, J., & ...',
-          venue: 'CHI 2027 (under review)',
-          context: 'SUBMITTED SEPTEMBER 2026',
-          points: ['한 줄 요약', '기여점']
+          title: 'Vibe design: a human–AI collaborative framework for iterative UI design with large language models',
+          authors: '<strong>Hwang, J.</strong>, & Kang, J.',
+          venue: 'Expert Systems',
+          context: '',
+          points: []
         }
       ]
     },
-    */
 
     {
       label: 'PUBLISHED', color: '#1D6FC0',
       items: [
-        {
-          title: 'Vibe Design: Human-in-the-loop AI Agents for UI Design with Large Language Models',
-          authors: '<strong>Hwang, J.</strong>, & Kang, J.',
-          venue: 'HICSS 59 · Proc. Hawaii Int. Conf. on System Sciences, 4453–4462 · 2026 <a href="https://doi.org/10.24251/HICSS.2026.530" class="lnk"><strong>Link🔗</strong></a>',
-          context: 'MASTER’S THESIS · OUTSTANDING THESIS AWARD, AJOU GRADUATE SCHOOL',
-          image: './assets/research/vibedesign.png',
-          points: [
-            'Developed Vibe Design, a human–AI collaborative framework that integrates LLM-assisted prototyping and simulated usability testing into a single iterative workflow operating on interface screenshots rather than code.',
-            'Connected the LLM to Figma via the Model Context Protocol to generate and iterate on prototypes, and built a multi-agent architecture grounded in the Persona-Scenario-Goal method, in which a Researcher Agent interviews simulated users.',
-            'Conducted an exploratory study comparing simulated users grounded in demographics, personas, and interview transcripts, finding that richer user grounding produced feedback more closely aligned with human usability testing.',
-            'Showed that simulated evaluation can complement but not replace real user participation, particularly for higher-level redesign insights.'
-          ]
-        },
         {
           title: 'LLM-Based Analysis of Small Business Complaints and Policy Demand Gaps',
           authors: 'Choi, H., <strong>Hwang, J.</strong>, Lee, H., & Kang, J.',
@@ -629,6 +614,25 @@ const SITE_DATA = {
             'Collaborated with Prof. Taeyoung Yoon (School of Law) throughout the study, integrating legal expertise into topic labeling and the interpretation of dispute types.',
             'Applied a two-stage text-mining framework to news articles and legal consultations, deriving 6 dispute types in the guardianship system.',
             'Introduced the BERT-LDA hybrid topic model to Korean research for the first time, outperforming a BERT-only baseline in clustering quality.'
+          ]
+        }
+      ]
+    },
+
+    {
+        label: 'CONFERENCE PROCEEDINGS', color: '#5F5B52',
+      items: [
+        {
+          title: 'Vibe Design: Human-in-the-loop AI Agents for UI Design with Large Language Models',
+          authors: '<strong>Hwang, J.</strong>, & Kang, J.',
+          venue: 'HICSS 59 · Proc. Hawaii Int. Conf. on System Sciences, 4453–4462 · 2026 <a href="https://doi.org/10.24251/HICSS.2026.530" class="lnk"><strong>Link🔗</strong></a>',
+          context: 'MASTER’S THESIS · OUTSTANDING THESIS AWARD, AJOU GRADUATE SCHOOL',
+          image: './assets/research/vibedesign.png',
+          points: [
+            'Developed Vibe Design, a human–AI collaborative framework that integrates LLM-assisted prototyping and simulated usability testing into a single iterative workflow operating on interface screenshots rather than code.',
+            'Connected the LLM to Figma via the Model Context Protocol to generate and iterate on prototypes, and built a multi-agent architecture grounded in the Persona-Scenario-Goal method, in which a Researcher Agent interviews simulated users.',
+            'Conducted an exploratory study comparing simulated users grounded in demographics, personas, and interview transcripts, finding that richer user grounding produced feedback more closely aligned with human usability testing.',
+            'Showed that simulated evaluation can complement but not replace real user participation, particularly for higher-level redesign insights.'
           ]
         }
       ]
