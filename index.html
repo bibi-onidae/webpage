@@ -498,7 +498,7 @@
 
     <footer class="foot">
       <!-- 내용을 고칠 때마다 날짜를 갱신하세요 -->
-      <p>Last Update: November 2026</p>
+      <p>Last Update: December 2026</p>
     </footer>
 
   </main>
@@ -562,7 +562,7 @@ const SITE_DATA = {
         /* 진행 중인 연구가 더 있으면 위 { ... } 를 복사해 쉼표로 이어 붙이세요 */
       ]
     },
-
+    /*
     {
       label: 'IN PRODUCTION', color: '#7A6FBF',
       items: [
@@ -574,11 +574,24 @@ const SITE_DATA = {
           points: []
         }
       ]
-    },
+    },*/
 
     {
       label: 'PUBLISHED', color: '#1D6FC0',
       items: [
+        {
+          title: 'Vibe Design: A Human–AI Collaborative Framework for Iterative UI Design With Large Language Models',
+          authors: '<strong>Hwang, J.</strong>, & Kang, J.',
+          venue: 'Expert Systems, 44, e70518 · 2027 <a href="https://doi.org/10.1111/exsy.70518" class="lnk"><strong>Link🔗</strong></a>',
+          context: 'EXTENDED FROM THE HICSS 59 PAPER',
+          image: './assets/research/vibedesignconcept.png',
+          points: [
+            'Defined Vibe Design as a UI design thinking process in which Empathize, Define, and Ideate remain human-led, while Prototype and Test are supported by AI. Separated this concept from the framework that implements it.',
+            'Re-evaluated the simulated usability testing against 96 themes from human testing with five participants. Reported Precision and F1 alongside Coverage, and added held-out, baseline, and ablation conditions, each run three times.',
+            'Found that demographic and persona grounding reproduced 31% and 35% of the human themes. Interview grounding reached 81%, but only as a within-sample upper bound: transcripts from other applications performed like persona grounding (36% vs. 33%).',
+            'Showed that a single prompt per screen outperformed the moderated two-agent interview (61% vs. 33%). Precision stayed at or below 30%, and three practicing designers rated the simulated statements of little use for redesign, so simulation can complement but not replace user participation.'
+          ]
+        },
         {
           title: 'LLM-Based Analysis of Small Business Complaints and Policy Demand Gaps',
           authors: 'Choi, H., <strong>Hwang, J.</strong>, Lee, H., & Kang, J.',
